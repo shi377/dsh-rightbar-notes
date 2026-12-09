@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Session notes">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#2f6f9f"/>
+  <path d="M20 17h16.5L45 25.5V47a2 2 0 0 1-2 2H20a2 2 0 0 1-2-2V19a2 2 0 0 1 2-2Z" fill="#ffffff" fill-opacity="0.94"/>
+  <path d="M36 17v9h9" fill="#d7e6f2"/>
+  <g stroke="#2f6f9f" stroke-width="3" stroke-linecap="round">
+    <path d="M25 32h14"/>
+    <path d="M25 39h9"/>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Right sidebar notes",
+    "description": "Adds a notes page to the DSH right sidebar: one scratchpad per session, with export and import."
+  }
+}
