@@ -1,6 +1,6 @@
 {
   "name": "dsh-rightbar-notes",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Notes panel in the DSH right sidebar: one scratchpad per session in the web GUI and DSH Desktop.",
   "type": "module",
   "main": "index.js",

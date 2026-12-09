@@ -25,7 +25,7 @@ dsh plugin --profile web add dsh-rightbar-notes
 
 装完**刷新页面**（网页版）或**重启应用**（DSH Desktop）。
 
-还没有 npm 包时，用 Release 里的 tgz：
+也可以用 Release 里的 tgz：
 
 ```sh
 dsh plugin --profile web add <tgz 直链>
