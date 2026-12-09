@@ -1,5 +1,7 @@
 # 右侧栏便签 · dsh-rightbar-notes
 
+> 需要 App 本体？→ **[DSH Go 仓库](https://github.com/ccch1mneyyy/dsh-Go)**（dsh-go — DeepSeek Harness 装进口袋）
+
 给 **DSH 网页版和 DSH Desktop** 的便签插件：在右侧栏放一个草稿页，每个会话一份，输入即自动保存。
 
 > 如果你用的是手机上的 **DSH Go App**，请装 [dsh-go-notes](https://github.com/shi377/dsh-go-notes) —— 那个是 App 原生入口（输入框胶囊 + 便签面板），和这个不是同一个插件。
